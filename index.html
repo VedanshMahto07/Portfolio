@@ -876,7 +876,7 @@ function fitTicketTitle(){
 function fillCase(i){
   const c=CASES[i];
   $('tTitle').textContent=c.title; fitTicketTitle(); $('tR1').textContent=c.r[0]; $('tR2').textContent=c.r[1]; $('tR3').textContent=c.r[2];
-  $('dKey').textContent = '// selected work';
+  $('dKey').textContent = 'selected work';
   $('dNum').textContent = String(i+1).padStart(2,'0')+' / '+String(CASES.length).padStart(2,'0');
   $('prev').classList.toggle('dim', i===0);
   $('pIndex').innerHTML = CASES.map((p,k)=>
