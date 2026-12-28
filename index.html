@@ -102,7 +102,7 @@ body.is-case .nav-case{opacity:1}
 /* screen videos sit on the laptop display inside the frame */
 .screen{position:absolute;left:272.8px;top:102.7px;width:894.4px;height:604.7px;z-index:8;overflow:hidden;border-radius:3px;background:#000;opacity:0;pointer-events:none}
 body.is-case .screen{pointer-events:auto;cursor:pointer}
-.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:0}
+.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:0;z-index:3;pointer-events:none}
 .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,0) 38%);pointer-events:none}
 .screen .flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:2;pointer-events:none}
 .vid-back{position:absolute;top:16px;left:16px;z-index:4;display:none;align-items:center;gap:6px;padding:7px 14px;border-radius:4px;background:rgba(11,47,32,.88);color:#fff;border:1px solid rgba(207,238,224,.35);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;backdrop-filter:blur(8px);cursor:pointer;transition:background .2s,color .2s}
@@ -283,6 +283,13 @@ body.is-finale .logo{opacity:1}
 .frame.d-fade{--m0:0px;--mt:0px;--mb:0px;--ms:0px;transition:--mt 1.6s cubic-bezier(.65,0,.35,1),--mb 1.6s cubic-bezier(.65,0,.35,1),--ms 1.6s cubic-bezier(.65,0,.35,1)}
 .frame.d-fade.glide{transition:transform var(--glide,1.7s) cubic-bezier(.65,0,.35,1),--mt var(--glide,1.7s) cubic-bezier(.65,0,.35,1),--mb var(--glide,1.7s) cubic-bezier(.65,0,.35,1),--ms var(--glide,1.7s) cubic-bezier(.65,0,.35,1)}
 .frame.d-fade.m-case{--mt:110px;--mb:60px;--ms:170px}
+@media (min-width:821px) and (max-width:1180px){
+  .tag{font-size:max(13px,calc(var(--n)*16.5));height:max(32px,calc(var(--n)*37));padding:0 max(14px,calc(var(--n)*18))}
+  .desc{width:max(168px,calc(var(--n)*225))}
+  .desc .p-item{font-size:max(11.5px,calc(var(--n)*13));padding:max(7px,calc(var(--n)*8)) max(10px,calc(var(--n)*12))}
+  .f-cards{grid-template-columns:1fr 1fr;width:min(680px,92%)}
+  .drawer{width:min(580px,92vw)}
+}
 @media (max-width:820px){
   :root{--n:calc(100vw / 430)}
   .wm,.script,.frame > .badge{display:none}
@@ -292,7 +299,7 @@ body.is-finale .logo{opacity:1}
   .tag{font-size:13px;height:30px;padding:0 12px}
   .m-wm{position:absolute;left:3vw;top:calc(12px + var(--n)*96);width:94vw;height:auto;overflow:visible}
   .m-wm text{font-family:"Inter Tight";font-weight:900;font-size:268px;letter-spacing:-6px}
-  .m-script{position:absolute;right:6vw;top:calc(12px + var(--n)*96 + 14vw);font-family:"Caveat Brush",cursive;font-size:15vw;line-height:1;transform:rotate(-7deg);white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .m-script{position:absolute;right:5vw;top:calc(12px + var(--n)*96 + 15vw);font-family:"Caveat Brush",cursive;font-size:10.5vw;line-height:1;transform:rotate(-7deg);white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.2)}
   .m-badge{position:absolute;right:2vw;top:calc(12px + var(--n)*96 + 9vw);width:27vw;height:calc(27vw * 1030 / 582);pointer-events:none;z-index:-1}
   .m-badge .badge{position:absolute;left:0;top:0;width:582px;height:1030px;transform-origin:288px 0;scale:var(--mbs,.18);translate:calc(-288px + 13.5vw) 0}
   .logo{top:calc(12px + var(--n)*4);font-size:15px;display:none}
@@ -313,9 +320,25 @@ body.is-finale .logo{opacity:1}
   .ticket .hole{width:15px;height:15px}
   .desc{left:calc(50% - min(43vw,180px));right:calc(50% - min(43vw,180px));width:auto;top:calc(62px + var(--th,150px) + 18px);bottom:auto}
   .desc .k{font-size:15px}
-  .desc .p-index{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
-  .desc .p-item{font-size:11.5px;padding:6px 8px}
+  .desc .p-index{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;margin-top:8px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .desc .p-index::-webkit-scrollbar{display:none}
+  .desc .p-item{font-size:11.5px;padding:6px 10px;white-space:nowrap;flex-shrink:0}
   .desc .num{display:none}
+  .screen-preview{padding:32px 36px}
+  .sp-btn{padding:11px 18px;font-size:15px}
+  .sp-title{font-size:68px}
+  .sp-sub{font-size:21px;line-height:1.4}
+  .sp-step{padding:16px 18px}
+  .sp-step b{font-size:14px}
+  .sp-step span{font-size:16.5px;line-height:1.35}
+  .sp-stack{font-size:15px}
+  .sp-hint{display:none}
+  .vid-back{padding:11px 18px;font-size:15px}
+  .finale{padding:64px 5vw 54px}
+  .f-sub{margin-bottom:8px}
+  .f-loc{margin-bottom:18px}
+  .f-cards{margin-bottom:18px}
+  .f-scroll-hint{bottom:12px;font-size:10px}
   .nav-case{bottom:calc(env(safe-area-inset-bottom) + 2.2vh);flex-direction:row;gap:8px}
   .nav-case .c{width:42px;height:42px}
   .nav-case svg{width:20px;height:20px}
@@ -330,6 +353,12 @@ body.is-finale .logo{opacity:1}
   .story-stats{grid-template-columns:repeat(2,1fr)}
   .drawer-head{padding:16px 18px}
   .drawer-body{padding:22px 18px 34px}
+}
+@media (max-width:480px){
+  .f-cards{grid-template-columns:1fr;gap:8px}
+  .f-ticket{padding:12px 14px;gap:6px}
+  .f-wm{font-size:48px}
+  .f-script{font-size:28px;margin-bottom:12px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -748,10 +777,11 @@ setTimeout(go,4000); // failsafe
 /* ---------- case content ---------- */
 let idx=0, busy=false;
 function stopAllVideos(){
-  vids.forEach(v=>{ v.getAnimations().forEach(a=>a.cancel()); v.pause(); v.controls=false; v.style.opacity='0'; });
+  vids.forEach(v=>{ v.getAnimations().forEach(a=>a.cancel()); v.pause(); v.controls=false; v.style.opacity='0'; v.style.pointerEvents='none'; });
   $('vidBack').classList.remove('show');
   const sp=$('screenPreview');
   sp.getAnimations().forEach(a=>a.cancel());
+  sp.style.display='';
   sp.style.pointerEvents='auto';
   sp.style.opacity='1';
 }
@@ -761,8 +791,10 @@ function playCaseVideo(i){
   const sp=$('screenPreview');
   sp.style.opacity='0';
   sp.style.pointerEvents='none';
+  sp.style.display='none';
   v.controls=true;
   v.style.opacity='1';
+  v.style.pointerEvents='auto';
   v.currentTime=0;
   const p=v.play(); if(p) p.catch(()=>{});
   $('vidBack').classList.add('show');
