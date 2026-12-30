@@ -7,7 +7,7 @@ Personal portfolio website for **Vedansh Mahto** — 4th-semester B.Tech Informa
 - **Interactive Hero & Laptop Dive:** Full-viewport emerald studio hero with a physics-animated lanyard **Engineer Card**, transitioning smoothly into an interactive MacBook showcase.
 - **5 Featured Projects:**
   1. **MediLook** — Full-stack MERN & multimodal AI clinical health platform ([Live](https://medilook.vercel.app) · [GitHub](https://github.com/VedanshMahto07/MediLook))
-  2. **PrepForge** — AI mock interview platform, ATS resume intelligence, encrypted BYOK & portable `SKILL.md` Agent Skill ([Live](https://prepforge-ai-three.vercel.app/) · [GitHub](https://github.com/VedanshMahto07/prepforge))
+  2. **PrepForge** — Installable AI interview prep PWA with Web Worker JS sandbox, GitHub Repo Griller, ATS intelligence, encrypted BYOK & portable `SKILL.md` Agent Skill ([Live](https://prepforge-ai-three.vercel.app/) · [GitHub](https://github.com/VedanshMahto07/prepforge))
   3. **NeuroPlan AI** — Adaptive study planner & cyberpunk dashboard ([Live](https://neuroplan-ai.vercel.app/) · [GitHub](https://github.com/VedanshMahto07/NeuroPlan-AI.git))
   4. **Ultrasonic Radar** — 180° Arduino UNO R4 + HC-SR04 servo radar with on-demand demo video
   5. **DHT11 Climate** — Real-time Arduino Uno temperature & humidity LCD monitor with on-demand demo video
