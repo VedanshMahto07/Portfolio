@@ -12,7 +12,7 @@ Personal portfolio website for **Vedansh Mahto** — 4th-semester B.Tech Informa
   4. **Ultrasonic Radar** — 180° Arduino UNO R4 + HC-SR04 servo radar with on-demand demo video
   5. **DHT11 Climate** — Real-time Arduino Uno temperature & humidity LCD monitor with on-demand demo video
 - **Slide-Over Drawers:**
-  - **My Story:** Academic timeline, VIT Technical Clubs (**TAM-VIT** & **E-Cell, VIT** — Junior Core, Web Domain), 6 certifications/simulations (Unstop, Deloitte/Forage, AWS, Samsung), and one-click Resume PDF.
+  - **My Story:** Academic timeline, VIT Technical Clubs (**TAM-VIT** & **E-Cell, VIT** — Junior Core, Technical Domain Member), 6 certifications/simulations (Unstop, Deloitte/Forage, AWS, Samsung), and one-click Resume PDF.
   - **Vision:** Focus areas across AI/ML, Full-Stack Mastery, AI Agents & Automation, and Product Impact.
   - **Contacts:** Direct email, GitHub, LinkedIn, Instagram, Phone, and Resume.
 - **Full-Screen Pull-Out Finale:** Scroll past the final project for an animated closing **Thank You / Let's Connect** screen (scroll back up anytime to return to projects).
