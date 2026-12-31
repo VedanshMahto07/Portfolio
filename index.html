@@ -27,7 +27,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ---------- stage + scene frame (1440x810, the video's own frame) ---------- */
 .stage{position:fixed;inset:0;overflow:hidden;background:linear-gradient(180deg,#0c3523 0%,#14503a 45%,#9fd8bf 100%)}
 body.is-story .stage,body.is-creds .stage,body.is-vision .stage,body.is-finale .stage{opacity:0;pointer-events:none;visibility:hidden}
-.warp-veil{position:fixed;inset:0;z-index:17;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,rgba(110,243,180,.24),rgba(11,47,32,.55) 55%,rgba(7,25,17,.85) 100%);backdrop-filter:blur(6px)}
 .frame{position:absolute;left:0;top:0;width:1440px;height:810px;transform-origin:0 0;will-change:transform}
 .frame.glide{transition:transform var(--glide,1.7s) cubic-bezier(.65,0,.35,1)}
 .layer{position:absolute;left:0;width:1440px;height:956.25px;display:block;user-select:none;pointer-events:none}
@@ -667,7 +666,6 @@ body.is-vision .logo{opacity:1}
   </div>
 </div>
 
-<div class="warp-veil" id="warpVeil" aria-hidden="true"></div>
 <!-- Full-Screen My Story Chapter -->
 <div class="story-page" id="storyPage" aria-hidden="true">
   <div class="s-intro" id="sIntro">
